@@ -1,0 +1,34 @@
+{
+  "classes": [
+    "a photo of cosmetics",
+    "a photo of a bird",
+    "a photo of a cat",
+    "a photo of clothes",
+    "a photo of dishes",
+    "a photo of a dog",
+    "a photo of flowers",
+    "a photo of food",
+    "a photo of mountains",
+    "a photo of nature",
+    "a photo of a party",
+    "a photo of a person",
+    "a photo of a sculpture"
+  ],
+  "db_dict": {
+    "a photo of cosmetics": "cosmetics",
+    "a photo of a bird": "bird",
+    "a photo of a cat": "cat",
+    "a photo of clothes": "clothes",
+    "a photo of dishes": "dishes",
+    "a photo of a dog": "dog",
+    "a photo of flowers": "flowers",
+    "a photo of food": "food",
+    "a photo of mountains": "mountains",
+    "a photo of nature": "nature",
+    "a photo of a party": "party",
+    "a photo of a person": "person",
+    "a photo of a sculpture": "sculpture"
+  },
+  "th_others": 0.5,
+  "imgs_path": "/home/jovyan/dlba_course_miba_25/topic_09/app/data"
+}
